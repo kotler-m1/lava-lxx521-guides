@@ -1,9 +1,6 @@
 # 🛠️ Stock ROM Restore Guide — Lava Play Ultra 5G (`lxx521`)
 
 
-
-
-
 > ⚠️ **Use this guide if your device is stuck in a bootloop, dm-verity corruption, or any other soft-brick state.**
 
 ---
@@ -31,6 +28,7 @@ Extract all three downloads into **one single folder**:
  ├── 📁 SP_Flash_Tool_v6.2120_Win
  └── 📁 MTK-Driver-v5.2307
 ```
+![Folder Structure](images/folder-structure.png)
 
 
 
