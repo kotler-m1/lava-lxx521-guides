@@ -25,7 +25,7 @@ How to flash and boot Custom ROMs or GSIs on **Lava Play Ultra 5G (`lxx521`)**, 
 ## Quick Links
 
 - **OrangeFox Device Tree (`OFox-12.1`):** [GitHub](https://github.com/kotler-m1/android_device_lava_LXX521-recovery/tree/OFox-12.1)
-- **OrangeFox Releases:** [GitHub Releases](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fkotler-m1%2FOrangeFox-Action-Builder%2Freleases)
+- **OrangeFox Releases:** [GitHub Releases](https://github.com/kotler-m1/android_device_lava_LXX521-recovery/releases)
 
 ## 💬 Support
 
