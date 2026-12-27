@@ -8,10 +8,10 @@ A collection of guides and documentation for the **Lava Play Ultra 5G (`lxx521`)
 
 ## Guides
 
-### 1. [Flashing Custom Recovery](FLASHING.md)
+### 1. [Flashing Custom Recovery](flashing.md)
 Unlock your bootloader, disable verified boot (`vbmeta`), back up partitions, flash **OrangeFox / TWRP** to `vendor_boot`, or restore stock recovery.
 
-### 2. [Restoring Stock Firmware](RESTORE.md)
+### 2. [Restoring Stock Firmware](restore.md)
 Unbrick or return to 100% stock firmware using **SP Flash Tool V6** on Windows or Linux (with full folder structure and screenshot walkthrough).
 
 ### 3. Root Guide
